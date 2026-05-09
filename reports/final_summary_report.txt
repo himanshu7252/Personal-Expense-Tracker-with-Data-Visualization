@@ -1,0 +1,11 @@
+PERSONAL EXPENSE TRACKER REPORT
+========================================
+Months covered: 12
+Assumed monthly income: 50000.00
+Total income (estimated): 600000.00
+Total spending: 716423.38
+Estimated savings: -116423.38
+Savings rate: -19.40%
+Average monthly spending: 59701.95
+Average daily spending: 3227.13
+Highest spending category: Rent (362639.36)

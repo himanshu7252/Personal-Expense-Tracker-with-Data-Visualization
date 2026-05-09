@@ -1,0 +1,321 @@
+date,category,amount,payment_method,note
+2025-01-01,Entertainment,1041.98,Net Banking,Streaming
+2025-01-02,Shopping,1392.42,Cash,Electronics
+2025-01-04,Travel,2795.9,Credit Card,Flight booking
+2025-01-07,Miscellaneous,586.04,Credit Card,Unexpected expense
+2025-01-13,Miscellaneous,775.88,Cash,Other
+2025-01-13,Utilities,1549.55,UPI,Internet bill
+2025-01-13,Utilities,2661.07,Debit Card,Internet bill
+2025-01-14,Transport,115.43,Net Banking,Metro card
+2025-01-16,Miscellaneous,744.97,Cash,Gifts
+2025-01-17,Food,231.58,UPI,Cafe
+2025-01-19,Entertainment,693.59,Net Banking,Streaming
+2025-01-21,Travel,3344.87,Net Banking,Local commute
+2025-01-23,Travel,2915.29,Credit Card,Local commute
+2025-01-23,Utilities,1662.44,Credit Card,Internet bill
+2025-01-24,Rent,12004.69,Credit Card,Monthly rent
+2025-01-25,Education,918.41,Cash,Course fee
+2025-01-31,Travel,3268.08,Net Banking,Local commute
+2025-02-01,Food,382.68,Cash,Snacks
+2025-02-02,Rent,12719.32,UPI,Monthly rent
+2025-02-03,Entertainment,519.61,Credit Card,Movie tickets
+2025-02-04,Transport,156.35,Net Banking,Fuel
+2025-02-05,Transport,55.17,Debit Card,Fuel
+2025-02-05,Rent,12153.15,Credit Card,Monthly rent
+2025-02-05,Miscellaneous,731.76,Credit Card,Other
+2025-02-06,Food,414.94,Credit Card,Groceries
+2025-02-06,Shopping,239.66,Debit Card,Household items
+2025-02-06,Shopping,1807.66,UPI,Clothes
+2025-02-07,Entertainment,777.2,Debit Card,Weekend outing
+2025-02-08,Rent,12551.09,Net Banking,Monthly rent
+2025-02-11,Food,310.85,Net Banking,Groceries
+2025-02-13,Travel,4424.35,Credit Card,Flight booking
+2025-02-14,Transport,206.09,Net Banking,Bus pass
+2025-02-14,Healthcare,1206.72,UPI,Doctor visit
+2025-02-16,Miscellaneous,879.83,Debit Card,Unexpected expense
+2025-02-16,Subscriptions,534.5,Credit Card,Software tool
+2025-02-17,Food,252.35,Cash,Groceries
+2025-02-17,Subscriptions,381.87,Debit Card,Music app
+2025-02-20,Transport,245.86,Debit Card,Cab fare
+2025-02-21,Travel,2375.0,Credit Card,Flight booking
+2025-02-21,Transport,286.22,Debit Card,Bus pass
+2025-02-22,Utilities,1821.87,Credit Card,Electricity bill
+2025-02-22,Miscellaneous,697.73,UPI,Other
+2025-02-22,Miscellaneous,639.51,Debit Card,Gifts
+2025-02-24,Rent,12189.88,Net Banking,Monthly rent
+2025-02-25,Miscellaneous,815.86,Credit Card,Other
+2025-02-28,Shopping,1308.41,Debit Card,Clothes
+2025-03-02,Transport,206.04,Debit Card,Fuel
+2025-03-03,Shopping,949.82,Net Banking,Household items
+2025-03-03,Shopping,1461.71,UPI,Household items
+2025-03-03,Utilities,2542.29,Credit Card,Internet bill
+2025-03-04,Subscriptions,432.5,UPI,Software tool
+2025-03-05,Education,5413.86,Net Banking,Books
+2025-03-07,Shopping,2531.53,Net Banking,Clothes
+2025-03-09,Rent,11570.52,UPI,Monthly rent
+2025-03-10,Shopping,1423.19,Cash,Electronics
+2025-03-12,Healthcare,535.03,UPI,Health checkup
+2025-03-13,Rent,12131.2,Credit Card,Monthly rent
+2025-03-15,Education,2293.55,Net Banking,Course fee
+2025-03-17,Utilities,1271.43,UPI,Electricity bill
+2025-03-18,Miscellaneous,684.49,Debit Card,Unexpected expense
+2025-03-19,Miscellaneous,125.56,Cash,Gifts
+2025-03-21,Entertainment,609.18,Net Banking,Movie tickets
+2025-03-22,Healthcare,599.3,Credit Card,Doctor visit
+2025-03-22,Shopping,1303.95,Cash,Clothes
+2025-03-22,Miscellaneous,773.95,Net Banking,Gifts
+2025-03-23,Subscriptions,429.14,Debit Card,Cloud storage
+2025-03-24,Rent,12830.79,Credit Card,Monthly rent
+2025-03-24,Rent,11969.06,Credit Card,Monthly rent
+2025-03-24,Miscellaneous,622.99,Cash,Unexpected expense
+2025-03-25,Education,1392.95,Credit Card,Books
+2025-03-25,Travel,1474.85,Cash,Hotel
+2025-03-26,Miscellaneous,509.72,Debit Card,Unexpected expense
+2025-03-27,Transport,74.21,UPI,Bus pass
+2025-03-27,Shopping,1277.9,Credit Card,Household items
+2025-03-29,Travel,3765.68,UPI,Flight booking
+2025-04-02,Transport,144.75,Credit Card,Metro card
+2025-04-04,Rent,12190.81,Debit Card,Monthly rent
+2025-04-04,Education,3272.54,Credit Card,Books
+2025-04-05,Education,2385.22,Credit Card,Course fee
+2025-04-08,Education,2538.91,UPI,Books
+2025-04-09,Subscriptions,465.22,UPI,Music app
+2025-04-12,Education,4111.91,Credit Card,Books
+2025-04-16,Entertainment,918.26,Cash,Streaming
+2025-04-19,Travel,1834.35,Credit Card,Local commute
+2025-04-20,Shopping,1191.54,Debit Card,Household items
+2025-04-20,Education,3636.05,Debit Card,Books
+2025-04-20,Transport,116.42,Net Banking,Metro card
+2025-04-22,Transport,275.72,Net Banking,Bus pass
+2025-04-23,Subscriptions,467.09,Debit Card,Software tool
+2025-04-23,Utilities,1411.69,Net Banking,Electricity bill
+2025-04-24,Transport,285.35,Credit Card,Bus pass
+2025-04-25,Shopping,898.5,UPI,Clothes
+2025-04-26,Transport,224.6,UPI,Cab fare
+2025-04-27,Miscellaneous,923.2,Credit Card,Other
+2025-04-28,Transport,181.88,Cash,Cab fare
+2025-04-29,Rent,12214.52,UPI,Monthly rent
+2025-04-29,Shopping,1651.34,Cash,Electronics
+2025-04-30,Travel,4461.09,Debit Card,Hotel
+2025-05-01,Transport,317.01,Credit Card,Metro card
+2025-05-01,Travel,1975.98,Cash,Local commute
+2025-05-02,Education,583.18,Cash,Books
+2025-05-06,Rent,12070.63,Net Banking,Monthly rent
+2025-05-08,Healthcare,1349.51,Cash,Medicines
+2025-05-09,Healthcare,1242.06,Net Banking,Medicines
+2025-05-10,Shopping,1507.69,Debit Card,Clothes
+2025-05-10,Transport,143.24,Credit Card,Metro card
+2025-05-13,Education,3764.54,Debit Card,Course fee
+2025-05-13,Utilities,3103.26,Credit Card,Water bill
+2025-05-15,Subscriptions,457.99,Net Banking,Cloud storage
+2025-05-15,Education,2141.98,Cash,Certification
+2025-05-16,Healthcare,516.9,UPI,Doctor visit
+2025-05-16,Transport,300.01,Debit Card,Metro card
+2025-05-17,Transport,240.63,Net Banking,Metro card
+2025-05-17,Food,482.04,UPI,Groceries
+2025-05-17,Healthcare,683.4,Net Banking,Medicines
+2025-05-19,Education,1437.59,Debit Card,Certification
+2025-05-19,Healthcare,629.25,Debit Card,Doctor visit
+2025-05-20,Education,1725.35,UPI,Books
+2025-05-20,Shopping,1119.35,Debit Card,Household items
+2025-05-20,Subscriptions,650.53,Net Banking,Music app
+2025-05-21,Miscellaneous,918.09,UPI,Unexpected expense
+2025-05-22,Rent,12457.04,Cash,Monthly rent
+2025-05-23,Entertainment,278.17,Credit Card,Movie tickets
+2025-05-23,Entertainment,696.59,UPI,Streaming
+2025-05-26,Rent,12586.87,Cash,Monthly rent
+2025-05-28,Entertainment,744.91,Debit Card,Weekend outing
+2025-05-29,Food,241.65,UPI,Lunch
+2025-05-31,Transport,146.84,Net Banking,Metro card
+2025-06-01,Shopping,725.92,Debit Card,Household items
+2025-06-03,Miscellaneous,772.4,Cash,Other
+2025-06-07,Transport,275.73,Credit Card,Fuel
+2025-06-08,Miscellaneous,343.63,Cash,Unexpected expense
+2025-06-10,Subscriptions,310.55,Cash,Music app
+2025-06-16,Food,215.01,Cash,Lunch
+2025-06-17,Shopping,2371.94,Debit Card,Electronics
+2025-06-17,Shopping,1317.42,Debit Card,Clothes
+2025-06-17,Transport,133.15,Credit Card,Bus pass
+2025-06-18,Utilities,1603.74,Debit Card,Water bill
+2025-06-19,Miscellaneous,590.09,Net Banking,Gifts
+2025-06-20,Healthcare,1157.16,Debit Card,Doctor visit
+2025-06-22,Education,2914.62,Credit Card,Books
+2025-06-22,Travel,4085.68,Debit Card,Flight booking
+2025-06-26,Subscriptions,513.75,Debit Card,Software tool
+2025-06-29,Utilities,1643.22,Debit Card,Water bill
+2025-06-29,Transport,314.04,Credit Card,Bus pass
+2025-06-30,Utilities,2141.95,Net Banking,Electricity bill
+2025-07-01,Miscellaneous,739.56,Cash,Other
+2025-07-03,Entertainment,758.17,Cash,Streaming
+2025-07-04,Shopping,1195.71,UPI,Clothes
+2025-07-06,Food,260.02,Credit Card,Lunch
+2025-07-06,Miscellaneous,685.56,UPI,Unexpected expense
+2025-07-06,Food,353.6,Net Banking,Groceries
+2025-07-09,Subscriptions,606.43,Cash,Cloud storage
+2025-07-11,Shopping,1689.34,Credit Card,Electronics
+2025-07-13,Subscriptions,368.21,Net Banking,Software tool
+2025-07-14,Utilities,2142.91,Cash,Water bill
+2025-07-14,Food,403.11,UPI,Lunch
+2025-07-14,Healthcare,1280.29,Net Banking,Doctor visit
+2025-07-15,Transport,131.17,Net Banking,Fuel
+2025-07-17,Travel,4785.19,Cash,Hotel
+2025-07-17,Subscriptions,330.43,Cash,Cloud storage
+2025-07-19,Healthcare,480.69,Credit Card,Doctor visit
+2025-07-19,Education,4209.94,Cash,Books
+2025-07-23,Travel,4862.09,Debit Card,Local commute
+2025-07-28,Utilities,2349.6,Debit Card,Electricity bill
+2025-07-28,Transport,147.15,UPI,Bus pass
+2025-07-29,Food,366.69,UPI,Groceries
+2025-07-30,Healthcare,388.3,Debit Card,Doctor visit
+2025-07-30,Rent,12166.99,Credit Card,Monthly rent
+2025-07-31,Rent,11835.3,UPI,Monthly rent
+2025-08-02,Transport,194.73,Net Banking,Fuel
+2025-08-06,Food,424.07,Cash,Groceries
+2025-08-06,Miscellaneous,578.35,UPI,Gifts
+2025-08-08,Shopping,1236.73,Net Banking,Electronics
+2025-08-09,Subscriptions,331.36,UPI,Music app
+2025-08-09,Shopping,2480.83,UPI,Household items
+2025-08-10,Education,2006.53,Cash,Books
+2025-08-10,Travel,5699.3,Cash,Local commute
+2025-08-11,Transport,50.0,Credit Card,Fuel
+2025-08-12,Healthcare,781.63,Credit Card,Health checkup
+2025-08-13,Subscriptions,368.52,Debit Card,Music app
+2025-08-15,Utilities,1824.52,Cash,Internet bill
+2025-08-18,Utilities,839.82,Net Banking,Electricity bill
+2025-08-18,Miscellaneous,1002.19,Debit Card,Gifts
+2025-08-19,Subscriptions,434.43,Debit Card,Software tool
+2025-08-19,Food,86.89,Debit Card,Snacks
+2025-08-21,Entertainment,426.63,Credit Card,Streaming
+2025-08-23,Rent,12463.0,Credit Card,Monthly rent
+2025-08-23,Transport,389.4,Cash,Cab fare
+2025-08-24,Education,3520.88,Credit Card,Books
+2025-08-25,Miscellaneous,715.34,Net Banking,Unexpected expense
+2025-08-26,Rent,12094.78,Net Banking,Monthly rent
+2025-08-26,Education,1695.47,UPI,Certification
+2025-08-27,Travel,5181.26,Credit Card,Hotel
+2025-08-27,Miscellaneous,267.7,Cash,Unexpected expense
+2025-08-28,Education,2969.82,Cash,Certification
+2025-08-28,Healthcare,1014.25,Cash,Medicines
+2025-08-29,Entertainment,531.45,Cash,Movie tickets
+2025-08-29,Travel,4220.5,Credit Card,Hotel
+2025-08-31,Utilities,1709.2,UPI,Internet bill
+2025-08-31,Food,342.91,Credit Card,Snacks
+2025-09-01,Food,252.86,UPI,Lunch
+2025-09-02,Food,353.49,Net Banking,Groceries
+2025-09-02,Travel,1980.97,Debit Card,Flight booking
+2025-09-05,Shopping,50.0,Debit Card,Electronics
+2025-09-08,Travel,2889.38,Credit Card,Flight booking
+2025-09-08,Shopping,2063.98,Net Banking,Electronics
+2025-09-11,Utilities,2033.96,Debit Card,Water bill
+2025-09-11,Entertainment,884.91,UPI,Movie tickets
+2025-09-12,Food,427.71,Net Banking,Cafe
+2025-09-16,Education,3689.62,Net Banking,Books
+2025-09-18,Education,4029.31,Credit Card,Certification
+2025-09-19,Education,2193.43,UPI,Books
+2025-09-21,Transport,184.57,Debit Card,Cab fare
+2025-09-22,Healthcare,807.88,Debit Card,Doctor visit
+2025-09-22,Subscriptions,320.93,Cash,Music app
+2025-09-23,Rent,11830.98,Debit Card,Monthly rent
+2025-09-23,Food,320.68,UPI,Cafe
+2025-09-24,Entertainment,773.23,Cash,Weekend outing
+2025-09-24,Miscellaneous,1182.85,Credit Card,Unexpected expense
+2025-09-25,Entertainment,989.74,UPI,Weekend outing
+2025-09-28,Travel,1622.53,Debit Card,Hotel
+2025-09-29,Rent,11720.71,UPI,Monthly rent
+2025-09-30,Food,415.44,Credit Card,Snacks
+2025-10-01,Rent,12682.44,Net Banking,Monthly rent
+2025-10-02,Food,525.42,Credit Card,Lunch
+2025-10-03,Shopping,2705.65,Net Banking,Electronics
+2025-10-04,Healthcare,452.37,Credit Card,Medicines
+2025-10-04,Education,1808.07,Cash,Course fee
+2025-10-05,Entertainment,518.5,Credit Card,Streaming
+2025-10-05,Miscellaneous,847.63,Debit Card,Gifts
+2025-10-09,Rent,11776.17,Debit Card,Monthly rent
+2025-10-09,Healthcare,1073.78,Debit Card,Doctor visit
+2025-10-10,Rent,12997.57,Credit Card,Monthly rent
+2025-10-10,Utilities,2151.73,Debit Card,Electricity bill
+2025-10-11,Transport,182.7,Cash,Fuel
+2025-10-11,Healthcare,903.38,Debit Card,Health checkup
+2025-10-15,Subscriptions,282.23,Debit Card,Music app
+2025-10-16,Entertainment,775.39,Net Banking,Weekend outing
+2025-10-17,Shopping,3661.96,Cash,Household items
+2025-10-18,Food,343.19,UPI,Lunch
+2025-10-19,Entertainment,526.62,Cash,Movie tickets
+2025-10-19,Rent,11436.07,Net Banking,Monthly rent
+2025-10-22,Travel,5109.89,Credit Card,Hotel
+2025-10-23,Rent,11034.89,Net Banking,Monthly rent
+2025-10-23,Miscellaneous,459.98,Credit Card,Gifts
+2025-10-24,Utilities,1933.89,Cash,Internet bill
+2025-10-26,Travel,1741.99,Debit Card,Hotel
+2025-10-27,Shopping,1856.06,UPI,Electronics
+2025-10-27,Miscellaneous,746.58,Credit Card,Unexpected expense
+2025-10-28,Shopping,977.72,Credit Card,Household items
+2025-10-28,Education,1647.31,Credit Card,Books
+2025-10-29,Healthcare,1274.38,Cash,Health checkup
+2025-10-29,Education,2958.56,Credit Card,Certification
+2025-10-30,Rent,11747.62,Net Banking,Monthly rent
+2025-10-31,Utilities,1679.75,Cash,Internet bill
+2025-10-31,Education,1213.87,Debit Card,Books
+2025-11-01,Rent,11673.67,Credit Card,Monthly rent
+2025-11-02,Food,278.03,Cash,Snacks
+2025-11-03,Entertainment,902.14,UPI,Weekend outing
+2025-11-05,Utilities,2111.8,Net Banking,Electricity bill
+2025-11-05,Subscriptions,559.75,Net Banking,Music app
+2025-11-06,Shopping,1536.52,Credit Card,Clothes
+2025-11-07,Shopping,878.61,Net Banking,Electronics
+2025-11-08,Miscellaneous,460.81,Cash,Other
+2025-11-08,Miscellaneous,573.77,Net Banking,Gifts
+2025-11-09,Subscriptions,442.79,Credit Card,Music app
+2025-11-10,Subscriptions,582.56,Credit Card,Cloud storage
+2025-11-14,Miscellaneous,756.43,UPI,Unexpected expense
+2025-11-15,Utilities,996.05,Cash,Electricity bill
+2025-11-16,Transport,172.6,Credit Card,Metro card
+2025-11-17,Transport,150.33,UPI,Fuel
+2025-11-17,Utilities,2072.76,Credit Card,Internet bill
+2025-11-17,Travel,2321.31,Debit Card,Hotel
+2025-11-18,Miscellaneous,530.97,UPI,Gifts
+2025-11-19,Education,2830.29,Debit Card,Certification
+2025-11-19,Transport,290.19,Cash,Fuel
+2025-11-21,Food,246.9,Cash,Snacks
+2025-11-26,Education,50.0,Debit Card,Books
+2025-11-26,Food,313.91,Cash,Snacks
+2025-11-28,Subscriptions,493.07,UPI,Music app
+2025-11-29,Subscriptions,520.35,UPI,Cloud storage
+2025-11-29,Healthcare,986.97,UPI,Medicines
+2025-11-29,Travel,4152.88,Debit Card,Flight booking
+2025-11-30,Transport,289.06,Cash,Cab fare
+2025-12-02,Utilities,625.16,UPI,Internet bill
+2025-12-03,Transport,305.29,Debit Card,Metro card
+2025-12-04,Transport,386.3,Cash,Bus pass
+2025-12-04,Shopping,1887.77,Cash,Electronics
+2025-12-05,Entertainment,649.27,Net Banking,Weekend outing
+2025-12-06,Utilities,2302.4,Credit Card,Internet bill
+2025-12-08,Subscriptions,489.72,Cash,Cloud storage
+2025-12-08,Rent,11623.91,Debit Card,Monthly rent
+2025-12-09,Shopping,2234.54,UPI,Household items
+2025-12-10,Healthcare,1093.18,UPI,Doctor visit
+2025-12-10,Shopping,1374.54,Debit Card,Household items
+2025-12-11,Transport,308.97,UPI,Metro card
+2025-12-11,Education,3595.52,Credit Card,Certification
+2025-12-12,Transport,212.09,UPI,Cab fare
+2025-12-13,Entertainment,564.36,Debit Card,Weekend outing
+2025-12-13,Rent,11488.3,UPI,Monthly rent
+2025-12-15,Rent,12427.39,UPI,Monthly rent
+2025-12-15,Subscriptions,505.13,Cash,Cloud storage
+2025-12-16,Healthcare,873.36,UPI,Medicines
+2025-12-17,Subscriptions,405.81,UPI,Software tool
+2025-12-18,Healthcare,898.61,UPI,Health checkup
+2025-12-20,Utilities,1529.44,Net Banking,Electricity bill
+2025-12-20,Transport,166.35,Cash,Fuel
+2025-12-20,Subscriptions,456.2,UPI,Software tool
+2025-12-20,Miscellaneous,668.4,Debit Card,Unexpected expense
+2025-12-22,Education,1830.32,UPI,Books
+2025-12-23,Entertainment,418.01,Net Banking,Movie tickets
+2025-12-24,Subscriptions,627.54,Credit Card,Music app
+2025-12-24,Shopping,536.77,Debit Card,Electronics
+2025-12-24,Healthcare,995.4,UPI,Medicines
+2025-12-26,Shopping,1320.34,UPI,Clothes
+2025-12-26,Shopping,1723.37,Net Banking,Electronics
+2025-12-27,Travel,2267.92,UPI,Flight booking
+2025-12-29,Miscellaneous,401.13,Debit Card,Gifts
+2025-12-29,Shopping,1847.28,Cash,Household items
